@@ -1,5 +1,3 @@
-# Welcome to the Babelish wiki!
-
 ## A very simple use case:
 
 On the test data folder there are some examples like: https://github.com/netbe/Babelish/blob/master/test/data/test_data_multiple_langs.csv
