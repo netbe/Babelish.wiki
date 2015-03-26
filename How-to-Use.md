@@ -1,3 +1,30 @@
+## General usage
+
+```
+› babelish help
+Commands:
+  babelish android2csv     # Convert .xml files to CSV file
+  babelish csv2android     # Convert CSV file to .xml
+  babelish csv2json        # Convert CSV file to .json
+  babelish csv2php         # Convert CSV file to .php
+  babelish csv2strings     # Convert CSV file to .strings
+  babelish csv_download    # Download Google Spreadsheet containing translations
+  babelish help [COMMAND]  # Describe available commands or one specific command
+  babelish json2csv        # Convert .json files to CSV file
+  babelish open FILE       # Open local csv file in default editor or Google Spreadsheet containing translations in default browser
+  babelish php2csv         # Convert .php files to CSV file
+  babelish strings2csv     # Convert .strings files to CSV file
+  babelish version         # Display current version
+Options:
+  [--verbose], [--no-verbose]
+```
+
+You can use a **configuration file** to hold all your commandline arguments into a file.
+Place a `.babelish` file (YAML) in your repo where you will run the command. In case you need to reset the Google Drive token you have to delete the .babelish.token file.
+See [.babelish.sample](.babelish.sample) file in the doc folder. as the possible values.
+
+*For previous CSV-to-iOS-Localizable.strings-converter, rename your `.csvconverter` into `.babelish`.*
+
 ## A very simple use case:
 
 On the test data folder there are some examples like: https://github.com/netbe/Babelish/blob/master/test/data/test_data_multiple_langs.csv
@@ -35,4 +62,4 @@ The parser ignores every line that has ESCAPE in the first column (_column=0_).
 
 ***
 
-## Contributions to this file are VERY welcome.
+### Contributions to this file are VERY welcome.
