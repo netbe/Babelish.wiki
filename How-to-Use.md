@@ -30,9 +30,10 @@ See [.babelish.sample](.babelish.sample) file in the doc folder. as the possible
 On the test data folder there are some examples like: https://github.com/netbe/Babelish/blob/master/test/data/test_data_multiple_langs.csv
 
 And to generate a .strings file, the command would be:
-`babelish csv2strings --filename test_data_multiple_langs.csv --langs English:en,German:de, French:fr,Spanish:es`
+`babelish csv2strings --filename=test_data_multiple_langs.csv --langs English:en,German:de, French:fr,Spanish:es`
 
-
+command line to convert strings to a csv file:
+`babelish strings2csv --filenames=en.strings es.strings fr.strings id.strings`
 ***
 
 ## Tip: use configuration files!
