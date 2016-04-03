@@ -55,7 +55,7 @@ You can escape rows using the configuration:
 
 
 Then, when you run:
-`babelish csv2strings --filename test_data_multiple_langs.csv --langs English:en,German:de, French:fr,Spanish:es`
+`babelish csv2strings --filename test_data_multiple_langs.csv --langs English:en, German:de, French:fr, Spanish:es`
 
 
 The parser ignores every line that has ESCAPE in the first column (_column=0_).
